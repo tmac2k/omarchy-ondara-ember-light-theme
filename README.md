@@ -1,20 +1,20 @@
-# Ondara Gruvbox Light for Omarchy
+# Ondara Ember Light for Omarchy
 
-The **Gruvbox Light** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Gruvbox Light**
 (light), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Gruvbox Light](backgrounds/0-0_5-golden-fields.jpg)
+![Ondara Ember Light](backgrounds/0-0_5-golden-fields.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-gruvbox-light-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ember-light-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-gruvbox-light
+omarchy theme set ondara-ember-light
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
